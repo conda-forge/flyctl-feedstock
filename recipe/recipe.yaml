@@ -1,5 +1,5 @@
 context:
-  version: "0.5.34"
+  version: "0.5.35"
 
 package:
   name: flyctl
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/superfly/flyctl/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c0d080b14cd4f0a69f059d82a74f33290da00c7daf52c1c988f94761986b0212
+  sha256: 85bee5ecbe1e7b30081427d5c00ddf8ed61ccfa9b8ae293dc98a6aeb2c92c10f
 
 build:
   number: 0
